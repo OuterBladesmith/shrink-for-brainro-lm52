@@ -1,4 +1,4 @@
-
+Experience shrink for brainrots like never before with shrink for brainrots Scripts underground, the #1 Script. Includes instant win and speed for
 
 
 
